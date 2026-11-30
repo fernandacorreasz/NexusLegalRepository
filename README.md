@@ -1,8 +1,11 @@
 # NexusLegal
+Projeto desenvolvido para práticas de Segurança da Informação, com foco na análise de código-fonte, identificação de vulnerabilidades, avaliação de riscos e implementação de boas práticas de segurança no desenvolvimento de software.
 
-Plataforma integrada para escritórios que atuam com serviços jurídicos, contábeis e fiscais para empresas e pessoas físicas. O workspace reúne carteira de clientes, processos, obrigações, documentos, tarefas, auditoria e gestão de acessos.
+O projeto tem finalidade educacional, proporcionando um ambiente prático para investigação de falhas de segurança, análise de vulnerabilidades na arquitetura e no código-fonte, testes de segurança e implementação de soluções corretivas.
 
-Essa aplicação foi desenvolvida de forma didática para práticas de segurança. Teste educacional.
+sistema simulação integrada para escritórios que atuam com serviços jurídicos, contábeis e fiscais para empresas e pessoas físicas. O workspace reúne carteira de clientes, processos, obrigações, documentos, tarefas, auditoria e gestão de acessos.
+
+
 
 ## Executar
 
